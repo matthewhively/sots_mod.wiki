@@ -13,7 +13,7 @@ Phase 2
 4) Nerf planetary bombardment to require more specialized weapon systems.
 5) Rebalance ship DPS vs HP so that ships aren't destroyed so quickly in combat late game.
 6) Rework point defense to be less overpowering against drones.
-7) Remove abusive or unfun combat mechanics (mines, intangebility)
+7) Remove abusive or unfun combat mechanics (mines, intangebility, plagues)
 8) Rework or remove mining.
 9) Enhanced options in the missiles tree.
 10) More tradeoff between armor piercing ballistics and regular ballistics.
