@@ -1,0 +1,1 @@
+To grep on windows: powershell `dir -Recurse | Select-String -pattern "Find Me"`
