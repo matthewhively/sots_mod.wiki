@@ -3,3 +3,7 @@ To grep on windows: powershell `dir -Recurse | Select-String -pattern "Find Me"`
 Tactical Speed is MOSTLY handled by the engine. Modified by other sections.<br>
 Rotational speed is MOSTLY handled by command section. Modified by other sections.<br>
 For all sections, the ship stats are the SUM total of attributes defined by all sections.
+
+All text configuration files are in ANSI text format. SotS cannot understand UTF8. DO NOT convert to UTF8 file format.
+
+All text configuration files understand `//` as a comment delimiter, but do not understand `/* */` as block comments
