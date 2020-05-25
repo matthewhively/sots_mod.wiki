@@ -25,3 +25,8 @@ When a player is configured to start with additional technologies from the start
 | R  | Light Emitters  |   |
 | R  |  Sniper Cannon   |   |
 | R  |  Particle Beam   |   |
+
+***
+
+AI research notes:
+https://docs.google.com/spreadsheets/d/11FlKAKSJyd6LF6M_ey5aS9TPug75sWkSyjNhRAoXnqc/edit?usp=sharing
