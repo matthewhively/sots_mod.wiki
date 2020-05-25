@@ -1,12 +1,12 @@
 Purpose of this mod:
 
-Phase 1
+Phase 1 ([[Phase 1 Details]])
 1) To make generalized [[quality of life]] improvements to the base game of Sword of the Stars
 2) To [[enhance the AI]] as much as easily practical without relying on gimicks like enhanced research speed (eg hard difficult)
 3) To slightly tweak each race's [[drive systems]]. More consistency and interesting decisions to be made.
 4) Fix some less than fun random encounters.
 
-Phase 2
+Phase 2 ([[Phase 2 Details]])
 1) Provide more tech tree interconnections. Entire technology families should not be gated by a single prerequisite tech.
 2) Slow down the age of cruisers.
 3) Rework [[Zuul enslavement]] to be less of a short term boost and more something to manage consistently all game.
@@ -20,7 +20,7 @@ Phase 2
 11) Improve long term effectiveness of reflective coating armor upgrades.
 12) Nerf or remove biome colonizers. (move to later game)
 
-Phase 3 (highly experimental)
+Phase 3 (highly experimental) ([[Phase 3 Details]])
 1) Rework stations to be more interesting and integral parts of an empire (instead of small bonuses)
 2) Introduce new scaling mechanisms so that very large empires do not trivialize the tech tree research costs.
 3) Add new interesting technologies borrowed from other mods.
