@@ -1,0 +1,64 @@
+# List of Changes
+- Adjusted some attributes of the gallactic collision map to make the arms more dense and the center less dense.
+- Shrank icon size for tiny weapon mounts slightly
+- Updated player colors 15 instead of 10
+- Shrank text in game setup screen so 15 colors will fit.
+- Added missing armor upgrades to Tarka & Liir FireControl CR sections (consistent with other races)
+- Added all armor upgrades to Asteroid Monitors
+- Added reasonable armor upgrades to all stations (all races)
+- Added basic armor upgrades to `Police Cutters`
+- Increased stars in Mini Clusters from 5 -> 8
+
+### Techtree
+- Standardized costs for all Xeno Technologies. (Benefits of befriending certain races aren't enough reason for different costs). Zuul remains more expensive because there are fewer levels.
+- Intangibility removed. The AI cannot handle it properly, and the battles aren't really fun.
+- Removed Assimilation plague. Not a fun mechanic. Kinda OP.
+- Fixed technology benefit hints for several technologies. (Expert Systems, Cybernetic Interfaces, Gravity Control)
+- Fixed technology descriptions to use consistent terms: "Industrial Output" and "ship construction cost"
+- Human `Node Pathing` is now 100% upgrade
+- Morrigi `Gravitational Synergy` is now 80% chance.
+
+
+### Ship movement and FTL
+- Renamed several drive systems to be shorter more clearer in upgrade. EG improved stutter warp => blink
+- Added plasma focusing upgrade to several sections that were missing it: Hiver & Liir DNs
+- Fixed many inconsistencies in engine attributes within each race. (E.G. earlier drive is faster than later drive, or one random drive section is faster than other similar engines in sequence)
+- Adjusted MASS of engine sections to scale more logically as engines upgrade.
+- In tactical combat DN should be slower than CR which are slower than DE, within each specific race.
+- Fixed `Police Cutters` to have standard range & speed for Fusion level of their race.
+- Increased human basic node-drive to range 10. This should reduce the cases where human players are "stuck" in early game behind long node lines (especially on scaling 9LY maps)
+- Made Extended Range CR and DE sections consistent in their range boost. (whichever one was greater)
+
+
+### Encounters
+- Tightened up spread in swarm (& queen) death rewards. Average remains the same
+- Slightly later random encounter min-turn
+- Nerfed `The Herald` severely 
+    - Reduces moral damage
+    - Checks for new threats less often (might be able to get ahead of his path)
+    - Much slower DN speed
+    - Much slower DE rider speed
+    - Reduce number of point defense sections
+    - Herald is lazier about noticing new threats (too busy preaching)
+    - Nerfed DE rider hit points
+
+### Freighters
+- 1 freighter per route instead of 5, Increased monetary cost to match.
+- Boosted freighter capture bonus to encourage capture.
+- Fixed freighter HP so that DE < CR < CRQ by reasonable scaling amounts.
+- Increased construction cost for CR freighters. AI doesn't build them, so this is a nerf to players. DE were not adjusted.
+- Standardized range and made them consistent in speed for a given race.
+
+### Imported "Grand Campaign" or another mod
+- Merged in Starmap names from: *Ultimate Starname Compilation* by pndrev Version 1.03b for Distant Worlds, 08.10.2009
+- Boosted LOD distances from another mod
+- Made end game threats appear at a later turn
+- Increased locust resource bonus
+- Tweaked VN fighters, satalights
+- Adjusted VN arrive/flee distances
+- VN homeworld can be further away
+- More blasteroids
+- Adjusted swarm arrive distance
+- Tweaked `Asteroid Monitors` location to be more consistent whether owned or not
+- Added variance to swarmer spread rate & crow ruins spawns
+
