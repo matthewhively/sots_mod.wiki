@@ -31,7 +31,7 @@
 
 
 ### Encounters
-- Tightened up spread in swarm (& queen) death rewards. Average remains the same
+- Tightened up spread in swarm (& queen) death credit bonus. The average value remains the same.
 - Slightly later random encounter min-turn
 - Nerfed `The Herald` severely 
     - Reduces moral damage
