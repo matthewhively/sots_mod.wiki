@@ -1,4 +1,6 @@
-To grep on windows: powershell `dir -Recurse | Select-String -pattern "Find Me"`
+To grep on windows: 
+powershell `dir -Recurse | Select-String -pattern "Find Me"`
+with some file types excluded `dir -Recurse -exclude *tga, *x, *fx, *dds, *wav, *ogg | Select-String -pattern "106"`
 
 Tactical Speed is MOSTLY handled by the engine. Modified by other sections.<br>
 Rotational speed is MOSTLY handled by command section. Modified by other sections.<br>
