@@ -1,1 +1,1 @@
-FOOTER: [[helpful notes]] * [[Map Documentation]]
+FOOTER: [[helpful notes]] * [[Map Documentation]] * [[Tech Tree]]
