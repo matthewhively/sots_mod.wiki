@@ -14,4 +14,4 @@ All text configuration files understand `//` as a comment delimiter, but do not 
 
 In Ship sections:
 Preview offset = `([+Left,-Right], [+Forward,-Back], [+Down,-Up])` <br>
-NOTE: It appears forward/back requires a large amount of change to have a noticeable effect. (-1000?)
+NOTE: It appears forward/back requires a large amount of change to have a noticeable effect. (-1000?), and more for CR/DN than for DE
