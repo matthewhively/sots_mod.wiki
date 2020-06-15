@@ -13,12 +13,12 @@ Phase 2 ([[Phase 2 Details]])
 4) Nerf planetary bombardment to require more specialized weapon systems.
 5) Rebalance ship DPS vs HP so that ships aren't destroyed so quickly in combat late game.
 6) Rework point defense to be less overpowering against drones.
-7) Remove abusive or unfun combat mechanics (mines, intangebility, plagues)
-8) Rework or remove mining.
+7) Remove abusive or unfun combat mechanics (mines, missile kiting)
+8) See if there is a way to make mining traps possible to "beat".
 9) Enhanced options in the missiles tree.
 10) More tradeoff between armor piercing ballistics and regular ballistics.
 11) Improve long term effectiveness of reflective coating armor upgrades.
-12) Nerf or remove biome colonizers. (move to later game)
+12) Nerf biome colonizers. (move to later game)
 
 Phase 3 (highly experimental) ([[Phase 3 Details]])
 1) Rework stations to be more interesting and integral parts of an empire (instead of small bonuses)
