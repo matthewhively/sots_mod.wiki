@@ -10,6 +10,10 @@ All text configuration files are in ANSI text format. SotS cannot understand UTF
 
 All text configuration files understand `//` as a comment delimiter, but do not understand `/* */` as block comments
 
+All CSV configuration files understand `#` as a comment delimiter. DO NOT mix `//` and `#` it will error
+
+CSV configuration files may have issues with extra spaces. ALWAYS USE: `field,field` instead of `field, field`
+
 **AI is DEPENDENT on extended range ships in the early game at least. If they cannot reach a destination, they just sit there. They don't know how to scout with tankers.**
 
 In Ship sections:
