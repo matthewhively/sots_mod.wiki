@@ -19,3 +19,7 @@ CSV configuration files may have issues with extra spaces. ALWAYS USE: `field,fi
 In Ship sections:
 Preview offset = `([+Left,-Right], [+Forward,-Back], [+Down,-Up])` <br>
 NOTE: It appears forward/back requires a large amount of change to have a noticeable effect. (-1000?), and more for CR/DN than for DE
+
+For Reference:
+http://www.nickersonm.com/sots/SOTS%20ANY%201.7.2%20techtree%20v1.6.png
+http://chariot.nickersonm.com/ANY_TechTree.html
