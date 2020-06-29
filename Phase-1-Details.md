@@ -44,6 +44,7 @@
 - Added many ship sections and weapons to tech tree hints
 - Added special ship section hints for single section ships
 - Fixed some ship section hints that were not properly highlighting the relevant ship sections
+- Fixed icon for PD research.
 
 
 ### Ship movement and FTL
