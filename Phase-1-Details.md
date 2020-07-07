@@ -8,16 +8,16 @@
 - Added all armor upgrades to Asteroid Monitors
 - Added reasonable armor upgrades to all stations (all races)
 - Added basic armor upgrades to `Police Cutters`
-- Increased stars in Mini Clusters from 5 -> 8
+- Increased stars in Mini Clusters from 5 -> 15 (half that of regular clusters)
 - Many tech/section descriptions updated to better match in game behavior.
-- altered fleet maint color
+- altered fleet maintenance color
 - Applied sanity to gravboat stats
 - Fixed some preview window positioning
 - Standardized Tarka engine hp and construction costs
-- Standaridzed racial single engine ships speed/range
+- Standardized racial single engine ships speed/range
 - Tweaked dumbfire racks to reduce lag
 - Fixed outlier cost for human police cutters
-- PD rebalancing
+- PD re-balancing
 - Green/UV beamer damage increased
 - Tightened up laser family
 - Zuul devourer can now also repair ships
@@ -27,6 +27,9 @@
 - Buffed zuul flagship command quota
 - Fixed Hiver flagship command quota outlier
 - Massively buffed command station's command quota
+- Increased maximum map stars to 700 (from 350)
+- Added more AI ship/faction name options
+- Added a brief summary of racial differences to the game setup screen
 
 ### Techtree
 - Standardized costs for all Xeno Technologies. (Benefits of befriending certain races aren't enough reason for different costs).
@@ -45,6 +48,7 @@
 - Added special ship section hints for single section ships
 - Fixed some ship section hints that were not properly highlighting the relevant ship sections
 - Fixed icon for PD research.
+- Added tech prerequisite requirements for several techs that the AI always beelines. (to slow them down and give more scripting control)
 
 
 ### Ship movement and FTL
@@ -96,3 +100,4 @@
 - Added several missing ship sections to the AI affinities list: Morrigi War, Support, Slaver ships, Flagships, EW, Devourer, Boarding, Asteroid Monitor
 - re categorized all techs for the AI (weapon, empire, engine)
 - Adjusted weapon damage estimates in an attempt to get the AI to use more different types of weapons
+- Several changes to increase the likelihood that the AI will get Pulsed Fission quickly (and some other economic techs)
