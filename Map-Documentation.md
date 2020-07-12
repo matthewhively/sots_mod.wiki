@@ -14,6 +14,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - More stars didn't really effect starting position distribution.
 - Several Players may be clustered into one corner or another.
 - Players tend to be weighted more toward the bottom of the map than the top.
+- ??? What is the distance from cube -> cube
 
 ### Barred
 - Well distributed start positions. 
@@ -40,7 +41,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - Fairly well distributed players, though similar problem with cubes.
 - each cluster is a group of 4 or 5 stars (configurable in datafiles)
 - central star in cluster is 6 from the other 4 (configurable)
-- clusters are minimum of 12 apart (configurable)
+- clusters are minimum of 10 apart (configurable) @ 7LY scaling
 
 ### Hollow Sphere
 - Distribution of players is not exactly perfect, usually the top of the bottom has more players (5 vs 3)
@@ -49,8 +50,8 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 
 ### Rift 
 - positions are evenly spread (mostly) 4v4
-- @ 9LY everyone has multiple systems under 7 away
-- Central gap distance is configurable but defaults to 18.
+- @ 9LY everyone has multiple systems under 7 away (configurable)
+- Central gap distance is 18 (configurable)
 
 ### Collision
 - @ 5LY With proper tweaks in the configuration it is playable
@@ -60,6 +61,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 # Questionable
 
 ### Helix
+TODO: try reconfigure  (which options control it?)
 - @ 9 LY 2 human player are totally screwed at the bottom. (or top). 
 - There are A LOT of starting node lines that are 9.1 distance... just a bit too long!
 - This map sometimes has node lines that are a waste (90 units long).
@@ -92,7 +94,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - Should use 8LY to be safer.
 
 ### Arm 
-- 2 players are just screwed over by being on the central portion of the arm, where the stars more too spread out.
+- 2 players are just screwed over by being on the "central" portion of the arm, where the stars more too spread out.
 - 350 stars improves the situation slightly.
 - With a reduced number of players, 1 may still be in the bad position.
 - @ 7LY All Start positions barely playable
@@ -143,6 +145,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - `<It needs configuration params like collision>`
 
 ### Clusters
+TODO: try reconfigure
 - most starting positions are on the far edges of clusters where distances are extreme.
 - @9LY Cluster distance is 17
 - @7LY cluster distance is 15
@@ -150,6 +153,7 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - `<Needs max separation parameter (or minsep)>`
 
 ### Globular Clusters 
+TODO: try reconfigure
 - Similar problems to *Clusters*
 - @9LY distance between clusters is 18
 - Found a human with zero node line connections. This cannot be allowed.
