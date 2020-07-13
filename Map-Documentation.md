@@ -39,9 +39,11 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 
 ### Mini Clusters
 - Fairly well distributed players, though similar problem with cubes.
-- each cluster is a group of 4 or 5 stars (configurable in datafiles)
+- each cluster is a group of 4 or 5 stars (configurable)
 - central star in cluster is 6 from the other 4 (configurable)
 - clusters are minimum of 10 apart (configurable) @ 7LY scaling
+- NOTES:
+  - Cannot be less than 8 clusters
 
 ### Hollow Sphere
 - Distribution of players is not exactly perfect, usually the top of the bottom has more players (5 vs 3)
@@ -53,15 +55,15 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - @ 9LY everyone has multiple systems under 7 away (configurable)
 - Central gap distance is 18 (configurable)
 
-### Collision
-- @ 5LY With proper tweaks in the configuration it is playable
+### Galactic Collision
+- @ 5LY With modded tweaks to configuration it is playable
+- turns into a fuzzy blob shape as it approaches 700stars
 
 ***
 
 # Questionable
 
 ### Helix
-TODO: try reconfigure  (which options control it?)
 - @ 9 LY 2 human player are totally screwed at the bottom. (or top). 
 - There are A LOT of starting node lines that are 9.1 distance... just a bit too long!
 - This map sometimes has node lines that are a waste (90 units long).
@@ -70,6 +72,9 @@ TODO: try reconfigure  (which options control it?)
 - Changing number of players down did not fix unbalanced start positions
 - More stars helped with node line connections, but not perfect.
 - `< need to cap the distances somehow >`
+- NOTE:
+  - By increasing the absolute maximum of stars the number of swirls in the helix changes, thus condensing the stars.
+  - probably playable when the maximum stars is set to 700
 
 ### Clouds
 - @ 9LY Humans are fucked probably... the satellite clusters are too spread out.
@@ -117,6 +122,7 @@ TODO: try reconfigure  (which options control it?)
 - Adding more stars or lessening the distances did not help much.
 - `<NEED To cap distances>`
 - Maybe playable with 4+ colony start.
+- Will NOT allow more than 350 stars maximum (all other maps can go up to 799)
 
 ### Sphere 
 - @ 9LY this map is garbage.
@@ -129,6 +135,8 @@ TODO: try reconfigure  (which options control it?)
 - Edges are more un-even than in *disk* therefore even at 8LY the edges are too spread out
 - `<needs max separation>`
 - This probably also has issues with disconnected node lines.
+- becomes a circle as it approaches 700 stars at 7+LY scale (stars start to fill in the central area)
+- Absolute maximum 200LY diameter
 
 ### Hourglass
 - This map is clearly designed for a 2 team battle.
@@ -143,17 +151,24 @@ TODO: try reconfigure  (which options control it?)
 - Everyone starts in an arm, which limits their expansion prospects and easily screws over human factions.
 - @ greater than 6LY the arms are unplayable, and at 5/6LY the center is too dense to be navigable.
 - `<It needs configuration params like collision>`
+- might be playable at 500+ stars @ 7LY scale ... any less and the center is too dense, any more and humans are screwed
 
 ### Clusters
-TODO: try reconfigure
 - most starting positions are on the far edges of clusters where distances are extreme.
 - @9LY Cluster distance is 17
 - @7LY cluster distance is 15
 - Maybe playable at 6LY where cluster distance is 14
 - `<Needs max separation parameter (or minsep)>`
+- NOTES:
+  - Cannot be less than 8 clusters
+  - negative cluster separation is possible, at -15/20 the map is condensed quite a bit, but starts to become blobular
+  - seems unplayable at any configuration with 9LY
+  - With small stars per cluster leads to 100-700LY long filaments of stars to travel along. I think it runs into engine limits
 
 ### Globular Clusters 
-TODO: try reconfigure
 - Similar problems to *Clusters*
 - @9LY distance between clusters is 18
 - Found a human with zero node line connections. This cannot be allowed.
+- NOTES:
+  - Cannot be less than 8 clusters
+  - Small stars per cluster Ends up being very similar to mini-clusters except without a max cluster radius constraint
