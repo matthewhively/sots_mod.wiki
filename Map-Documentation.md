@@ -44,6 +44,10 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - clusters are minimum of 10 apart (configurable) @ 7LY scaling
 - NOTES:
   - Cannot be less than 8 clusters
+- Reasonable Combos:
+  - 5 stars, max 8, min 4, sep 6, 9LY scale
+  - 15 stars, max 8, min 4, sep 9.5, 9LY scale
+  - 30 stars, max 15, min 4, sep 12, 9LY scale
 
 ### Hollow Sphere
 - Distribution of players is not exactly perfect, usually the top of the bottom has more players (5 vs 3)
@@ -164,6 +168,8 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
   - negative cluster separation is possible, at -15/20 the map is condensed quite a bit, but starts to become blobular
   - seems unplayable at any configuration with 9LY
   - With small stars per cluster leads to 100-700LY long filaments of stars to travel along. I think it runs into engine limits
+- Reasonable Combos:
+  - TODO ??? Something good with 7LY (if possible)
 
 ### Globular Clusters 
 - Similar problems to *Clusters*
@@ -172,3 +178,5 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - NOTES:
   - Cannot be less than 8 clusters
   - Small stars per cluster Ends up being very similar to mini-clusters except without a max cluster radius constraint
+- Reasonable Combos:
+  - 10 stars, Path length 16, sep 4, 7LY scale
