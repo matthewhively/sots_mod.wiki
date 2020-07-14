@@ -60,8 +60,11 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
 - Central gap distance is 18 (configurable)
 
 ### Galactic Collision
-- @ 5LY With modded tweaks to configuration it is playable
+- @ 5/6LY With modded tweaks to configuration it is playable
 - turns into a fuzzy blob shape as it approaches 700stars
+- Reasonable Combos:
+  - MINSEP 6, ARMRATIO 90, ARMLENGTH 55, 30% Z, 180 rotation, 5/6 LY scale with at least 250 stars
+  - MINSEP 6, ARMRATIO 90, ARMLENGTH 55, -60 rotation, 5/6 LY scale with at least 250 stars
 
 ***
 
