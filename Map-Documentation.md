@@ -169,7 +169,8 @@ Divided maps into 3 categories. Initial testing at 9LY 250stars with followups a
   - seems unplayable at any configuration with 9LY
   - With small stars per cluster leads to 100-700LY long filaments of stars to travel along. I think it runs into engine limits
 - Reasonable Combos:
-  - TODO ??? Something good with 7LY (if possible)
+  - 10 per cluster stars, Path length 16, sep 4, 6LY scale
+  - stars: 329, 330, 332, 334, 336-342, 346-348, 351, 352, 359, 360, 369, 372, 379, 380, 384, 387, 389, 394, 395, 400
 
 ### Globular Clusters 
 - Similar problems to *Clusters*
