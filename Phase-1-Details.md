@@ -1,6 +1,5 @@
 # List of Changes
-(as of b70309e525e605df69412857c2801492438c991c)
-- Adjusted some attributes of the gallactic collision map to make the arms more dense and the center less dense.
+(as of 6c3230416936475679ef383691bc7e75152f4c38)
 - Shrank icon size for tiny weapon mounts slightly
 - Updated player colors 15 instead of 10
 - Shrank text in game setup screen so 15 colors will fit.
@@ -30,6 +29,9 @@
 - Increased maximum map stars to 700 (from 350)
 - Added more AI ship/faction name options
 - Added a brief summary of racial differences to the game setup screen
+- Modifications to (Globular) Clusters, Mini Clusters, Collision
+  - Globular Clusters and Clusters are now many small clusters, and Mini Clusters is now larger clusters (it ends up being more balanced that way)
+  - Collision is now 2 parallel galaxies
 
 ### Techtree
 - Standardized costs for all Xeno Technologies. (Benefits of befriending certain races aren't enough reason for different costs).
