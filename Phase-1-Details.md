@@ -2,6 +2,25 @@
 (as of 6c3230416936475679ef383691bc7e75152f4c38)
 
 ### Misc
+- Updated player colors 15 instead of 10
+  - Shrank text in game setup screen so 15 colors will fit.
+- Many tech/section descriptions updated to better match in game behavior.
+- Altered fleet maintenance color
+- Fixed some ship preview window positioning
+- Standardized racial single engine ships speed/range  (conform to fission or fusion or antimatter speeds)
+- Added more AI ship/faction name options
+- Added a brief summary of racial differences to the game setup screen
+
+
+
+### Starmap
+- Increased maximum map stars to 700 (from 350)
+- Modifications to (Globular) Clusters, Mini Clusters, Collision
+  - Globular Clusters and Clusters are now many small clusters, and Mini Clusters is now larger clusters (it ends up being more balanced that way)
+  - Collision is now 2 parallel galaxies
+- Increased stars in Mini Clusters from 5 -> 15 (half that of regular clusters)***
+
+### Ships
 - Hiver:: Fixed flagship command quota outlier (was slightly higher than others)
 - Tarka:: Added missing armor upgrades to FireControl CR sections (consistent with other races)
 - Tarka:: Standardized some engine hp and construction costs (so they scale logically)
@@ -10,26 +29,12 @@
 - Zuul:: repair ship had same repair points as support
 - Zuul:: Slight buff to wraith abductors
 - Zuul:: Buffed flagship command quota (20% higher than other races as intended)
-- Morrigi::Applied sanity to gravboat stats (mass,crew,cost,hitpoints)
-- Updated player colors 15 instead of 10
-- Shrank text in game setup screen so 15 colors will fit.
+- Morrigi:: Applied sanity to gravboat stats (mass,crew,cost,hitpoints)
+- Fixed outlier cost for human police cutters
+- Massively buffed command station's command quota
 - Added all armor upgrades to Asteroid Monitors
 - Added reasonable armor upgrades to all stations (all races)
 - Added basic armor upgrades to `Police Cutters`
-- Many tech/section descriptions updated to better match in game behavior.
-- Altered fleet maintenance color
-- Fixed some preview window positioning
-- Standardized racial single engine ships speed/range
-- Fixed outlier cost for human police cutters
-- Massively buffed command station's command quota
-- Increased maximum map stars to 700 (from 350)
-- Added more AI ship/faction name options
-- Added a brief summary of racial differences to the game setup screen
-- Modifications to (Globular) Clusters, Mini Clusters, Collision
-  - Globular Clusters and Clusters are now many small clusters, and Mini Clusters is now larger clusters (it ends up being more balanced that way)
-  - Collision is now 2 parallel galaxies
-- Increased stars in Mini Clusters from 5 -> 15 (half that of regular clusters)***
-
 
 ### Weapons
 - Shrank icon size for tiny weapon mounts slightly
