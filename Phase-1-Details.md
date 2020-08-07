@@ -10,7 +10,7 @@
 - Added more AI ship/faction name options
 - Added a brief summary of racial differences to the game setup screen
 - Added more default fleet names
-- Redesigned keybinds. Common commands are easy, less common commands are harder.
+- Redesigned keybinds. Common commands are easy, less common commands are harder. (stored in sots.ini.keybinds)
 
 
 ### Starmap
