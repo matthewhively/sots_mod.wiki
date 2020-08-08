@@ -1,5 +1,5 @@
 # List of Changes
-(as of 6a11231b46e5625f30e31b008eba3576a64340bf `Adjusted Repair amounts multiple races`)
+(as of 74b3efad1516f446001312b480a00e3c05ed2518 `Move Tech Fields around`)
 
 ### Misc
 - Updated player colors 15 instead of 10
@@ -12,6 +12,7 @@
 - Added more default fleet names
 - Redesigned keybinds. Common commands are easy, less common commands are harder. No Steam conflicts.
   - (stored in sots.ini.keybinds)
+- Base Slave death rate can be 0 if you have 3 levels of language tech + low climate hazard
 
 
 ### Starmap
@@ -64,6 +65,7 @@
 - Green/UV beamer damage increased
 - Tightened up laser family ranges
 - Tweaked dumbfire racks to reduce lag (fewer missiles, but higher dmg per missile)
+- Adjusted some comparison tooltips to be more accurate
 
 
 ### Techtree
@@ -79,7 +81,7 @@
 - Changed HCL to guaranteed unlock from x-ray instead of UV (cause the opposite makes no sense)
 - FTL broadband cheaper (it doesn't do much)
 - Added new types tech tree benefit hints
-  - TECHBEN_COMMAND, TECHBEN_SELFREPAIR,TECHBEN_RESEARCHSPD,TECHBEN_ECONOMIC
+  - TECHBEN_COMMAND, TECHBEN_SELFREPAIR, TECHBEN_RESEARCHSPD, TECHBEN_ECONOMIC, TECHBEN_BOMBARD_DMG
 - Added many ship sections and weapons to tech tree hints
 - Added special ship section hints for single section ships
 - Fixed some ship section hints that were not properly highlighting the relevant ship sections
