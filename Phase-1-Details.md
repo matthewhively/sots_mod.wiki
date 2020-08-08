@@ -10,7 +10,8 @@
 - Added more AI ship/faction name options
 - Added a brief summary of racial differences to the game setup screen
 - Added more default fleet names
-- Redesigned keybinds. Common commands are easy, less common commands are harder. No Steam conflicts. (stored in sots.ini.keybinds)
+- Redesigned keybinds. Common commands are easy, less common commands are harder. No Steam conflicts.
+  - (stored in sots.ini.keybinds)
 
 
 ### Starmap
@@ -52,7 +53,10 @@
 - Added all armor upgrades to Asteroid Monitors
 - Added reasonable armor upgrades to all stations (all races)
 - Added basic armor upgrades to `Police Cutters`
-
+- Fixed several DE mission sections that had turning stats as if they were command sections (Absorber, Deflector, Disruptor)
+- Toned down turning speed for DE AI command sections (they were at least double the next fastest section)
+- Brought Tanker/ER/Refinery/Support explosion damage inline with each other (no more outliers)
+- Modified turret HP to hopefully make it less likely that auto-resolve tanker explosions will disarm the opponent
 
 ### Weapons
 - Shrank icon size for tiny weapon mounts slightly
