@@ -1,16 +1,17 @@
 # List of Changes
 (as of 74b3efad1516f446001312b480a00e3c05ed2518 `Move Tech Fields around`)
+<br>Bugfixes listed with **[B]**
 
 ### Misc
 - Updated player colors 15 instead of 10
   - Shrank text in game setup screen so 15 colors will fit.
 - Altered fleet maintenance color
-- Fixed some ship preview window positioning
-- Standardized racial single engine ships speed/range  (conform to fission or fusion or antimatter speeds)
+- [B] Fixed some ship preview window positioning (not comprehensive)
+- [B] Standardized racial single engine ships speed/range  (conform to fission or fusion or antimatter speeds)
 - Added more AI ship/faction name options
 - Added a brief summary of racial differences to the game setup screen
 - Added more default fleet names
-- Redesigned keybinds. Common commands are easy, less common commands are harder. No Steam conflicts.
+- [B] Redesigned keybinds. Common commands are easy, less common commands are harder. No Steam conflicts.
   - (stored in sots.ini.keybinds)
 - Base Slave death rate can be 0 if you have 3 levels of language tech + low climate hazard
 
@@ -19,87 +20,95 @@
 - Increased maximum map stars to 700 (from 350)
   - This has the side effect of allowing the Helix map to be much thicker (more balanced) even at only 350 stars.
 - Rift
-  - MAXSEP increased to 10 (so that LY scale means more)
+  - [B] MAXSEP increased to 10 (so that LY scale means more)
   - RIFT_WIDTH increased to 18 (makes it more meaningful to finally cross the divide)
-- (Globular) Clusters
-  - now many small clusters with a small cluster separation distance
-  - This helps prevent players starting extremely far from the nearest star.
-  - 7LY scaling is still recommended for Clusters (un-necessary for Globular version)
+- Clusters
+  - Name => Filaments
+  - Configured as many small clusters with a tiny cluster separation distance
+  - Effect creates several long branching strings of stars (kinda like Helix, but not in a tube shape)
+  - 7LY scaling is recommended to prevent node lines from being too long
+- Globular Clusters
+  - Name => Real Space
+  - Configured as many small clusters with a tiny cluster separation distance
+  - Effect creates a roughly spherical blob similar to the old "mini-clusters" and "real-space"
+  - 7LY scaling is recommended to prevent node lines from being too long
 - Mini Clusters
+  - Name => Globular Clusters
   - Increased stars in Mini Clusters from 5 -> 22
-  - The increased map-gen constraints allow for more balanced starting positions under all LY scaling factors.
-  - Essentially replaces the old "globular clusters" configuration
+  - Since this one has map-gen constraints it allows for more balanced starting positions under all LY scaling factors.
+  - Effect creates a more balanced version of the old "globular clusters" template
 - Collision
   - Collision is now 2 parallel galaxies
+  - 7LY Scaling is recommended to prevent node lines from being too long and to maintain galactic shape definition
 - Changed star-system names so that each word is 11char or less (to help with word wrapping in the UI)
 - Unfortunately no other maps can be reconfigured.
 
 
 ### Ships
-- Hiver:: Fixed flagship command quota outlier (was slightly higher than others)
-- Tarka:: Added missing armor upgrades to FireControl CR sections (consistent with other races)
-- Tarka:: Standardized some engine hp and construction costs (so they scale logically)
-- Liir:: Added missing armor upgrades to FireControl CR sections (consistent with other races)
-- Zuul:: repair point adjustments
+- [B] Hiver:: Fixed flagship command quota outlier (was slightly higher than others)
+- [B] Tarka:: Added missing armor upgrades to FireControl CR sections (consistent with other races)
+- [B] Tarka:: Standardized some engine hp and construction costs (so they scale logically)
+- [B] Liir:: Added missing armor upgrades to FireControl CR sections (consistent with other races)
+- [B] Zuul:: repair point adjustments
   - CR repair ship slight reduction (still more than other races)
   - DN support increased
   - Repair Station increased
   - Devourer can now also repair ships (between CR & DN amount)
 - Zuul:: Slight buff to wraith abductors (1cp down from 2)
-- Zuul:: Buffed flagship command quota (20% higher than other races as intended)
-- Morrigi:: Applied sanity to gravboat stats (mass,crew,cost,hitpoints)
+- [B] Zuul:: Buffed flagship command quota (20% higher than other races as intended)
+- [B] Morrigi:: Applied sanity to gravboat stats (mass,crew,cost,hitpoints)
 - All races: DN support repair capacity = 2x Cruiser
-- Fixed outlier cost for human police cutters
+- [B] Fixed outlier cost for human police cutters
 - Massively buffed command station's command quota
 - Added all armor upgrades to Asteroid Monitors
 - Added reasonable armor upgrades to all stations (all races)
 - Added basic armor upgrades to `Police Cutters`
-- Fixed several DE mission sections that had turning stats as if they were command sections (Absorber, Deflector, Disruptor)
-- Toned down turning speed for DE AI command sections (they were at least double the next fastest section)
-- Brought Tanker/ER/Refinery/Support explosion damage inline with each other (no more outliers)
+- [B] Fixed several DE mission sections that had turning stats as if they were command sections (Absorber, Deflector, Disruptor)
+- [B] Toned down turning speed for DE AI command sections (they were at least double the next fastest section)
+- [B] Brought Tanker/ER/Refinery/Support explosion damage inline with each other (no more outliers)
 - Modified turret HP to hopefully make it less likely that auto-resolve tanker explosions will disarm the opponent
 
 ### Weapons
-- Shrank icon size for tiny weapon mounts slightly
+- Shrank icon size for tiny weapon mounts slightly <<< TODO: confirm this worked?  Which changelog was this?
 - PD re-balancing
 - Green/UV beamer damage increased
 - Tightened up laser family ranges
 - Tweaked dumbfire racks to reduce lag (fewer missiles, but higher dmg per missile)
-- Adjusted some comparison tooltips to be more accurate
+- [B] Adjusted some comparison tooltips to be more accurate (not comprehensive)
 
 
 ### Techtree
-- Standardized costs for all Xeno Technologies. (Races with more tech options is NOT enough reason to justify higher costs).
+- [B] Standardized costs for all Xeno Technologies. (Races with more tech options is NOT enough reason to justify higher costs).
   - Zuul remains more expensive because there are fewer levels.
   - Morrigi remain more expensive because they grant extra benefits (like disarming traps). However the 15% xnc research bonus does not exist.
 - Intangibility removed. The AI cannot handle it properly, and the battles aren't really fun.
 - Removed Assimilation plague. Not a fun mechanic.
-- Fixed technology benefit hints for several technologies. (Expert Systems, Cybernetic Interfaces, Gravity Control)
-- Fixed technology descriptions to use consistent terms: "Industrial Output" and "ship construction cost"
+- [B] Fixed technology benefit hints for several technologies. (Expert Systems, Cybernetic Interfaces, Gravity Control)
+- [B] Fixed technology descriptions to use consistent terms: "Industrial Output" and "ship construction cost"
 - Human `Node Pathing` is now 100% chance
 - Morrigi `Gravitational Synergy` is now 80% chance.
-- Changed HCL to guaranteed unlock from x-ray instead of UV (cause the opposite makes no sense)
+- [B] Changed HCL to guaranteed unlock from x-ray instead of UV (because the opposite makes no sense)
 - FTL broadband cheaper (it doesn't do much)
 - Added new types tech tree benefit hints
   - TECHBEN_COMMAND, TECHBEN_SELFREPAIR, TECHBEN_RESEARCHSPD, TECHBEN_ECONOMIC, TECHBEN_BOMBARD_DMG
-- Added many ship sections and weapons to tech tree hints
-- Added special ship section hints for single section ships
-- Fixed some ship section hints that were not properly highlighting the relevant ship sections
-- Fixed icon for PD research.
+- [B] Added many ship sections and weapons to tech tree hints
+- [B] Added special ship section hints for single section ships
+- [B] Fixed some ship section hints that were not properly highlighting the relevant ship sections
+- [B] Fixed icon for PD research.
 - Added tech prerequisite requirements for several techs that the AI always beelines.(to give more scripting control)
   - For example, AI would beeline level 2 language techs which is a waste of time in the extreme early game.
-- Many tech/section descriptions updated to better match in game behavior.
-- Removed mention of "Modular Construction" benefit "Civilian Generated Income" as it doesn't actually exist.
+- [B] Many tech/section descriptions updated to better match in game behavior.
+- [B] Removed mention of "Modular Construction" benefit "Civilian Generated Income" as it doesn't actually exist.
 
 
 ### Ship movement and FTL
 - Renamed several drive systems to be shorter more clearer in upgrade. EG "improved stutter warp" => "blink"
-- Added plasma focusing upgrade to several sections that were missing it: Hiver & Liir DNs
-- Fixed many inconsistencies in engine attributes within each race. (E.G. earlier drive is faster than later drive, or one random drive section is faster than other similar engines in sequence)
-- Adjusted MASS of engine sections to scale more logically as engines upgrade.
+- [B] Added plasma focusing upgrade to several sections that were missing it: Hiver & Liir DNs
+- [B] Fixed many inconsistencies in engine attributes within each race. (E.G. earlier drive is faster than later drive, or one random drive section is faster than other similar engines in sequence)
+- [B] Adjusted MASS of engine sections to scale more logically as engines upgrade.
 - In tactical combat DN should be slower than CR which are slower than DE, within each specific race.
-- Fixed `Police Cutters` to have standard range & speed for Fusion level of their race.
-- Increased human basic node-drive to range 10. This should reduce the cases where human players are "stuck" in early game behind long node lines (especially on scaling 9LY maps)
+- [B] Fixed `Police Cutters` to have standard range & speed for Fusion level of their race.
+- Increased human basic node-drive to range 10. This should reduce the cases where human players are "stuck" in early game behind long node lines (especially on 9LY scale maps)
 - Made Extended Range CR and DE sections consistent in their range boost. (whichever one was greater)
 - Adjusted FTL retreat timers
 - Re-standardized Tarka engine speed/range
@@ -108,7 +117,7 @@
 
 ### Encounters
 - Tightened up spread in swarm (& queen) death credit bonus. The average value remains the same.
-- Slightly later random encounter min-turn *****
+- Slightly later random encounter min-turn (35 from 25)
 - Adjusted how early/quickly endgame menaces will appear
 - Nerfed `The Herald` severely 
     - Reduces moral damage
@@ -122,9 +131,9 @@
 ### Freighters
 - 1 freighter per route instead of 5, Increased monetary cost to match.
 - Boosted freighter capture bonus to encourage capture.
-- Fixed freighter HP so that DE < CR < CRQ by reasonable scaling amounts.
+- [B] Fixed freighter HP so that DE < CR < CRQ by reasonable scaling amounts.
 - Increased construction cost for CR freighters. AI doesn't build them, so this is a nerf to players. DE were not adjusted.
-- Standardized range and made them consistent in speed for a given race.
+- [B] Standardized range and made them consistent in speed for a given race.
 
 
 ### Imported "Grand Campaign" or another mod
@@ -140,7 +149,7 @@
 
 
 ### AI changes
-- Added several missing ship sections to the AI affinities list: Morrigi War, Support, Slaver ships, Flagships, EW, Devourer, Boarding, Asteroid Monitor
+- [B] Added several missing ship sections to the AI affinities list: Morrigi War, Support, Slaver ships, Flagships, EW, Devourer, Boarding, Asteroid Monitor (maybe still ignored)
 - re categorized all techs for the AI (weapon, empire, engine)
 - Adjusted weapon damage estimates in an attempt to get the AI to use more different types of weapons
 - Several changes to increase the likelihood that the AI will get Pulsed Fission quickly (and some other economic techs)
