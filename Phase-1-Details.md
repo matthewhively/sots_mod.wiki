@@ -134,6 +134,7 @@
 - [B] Fixed freighter HP so that DE < CR < CRQ by reasonable scaling amounts.
 - Increased construction cost for CR freighters. AI doesn't build them, so this is a nerf to players. DE were not adjusted.
 - [B] Standardized range and made them consistent in speed for a given race.
+- Trade sector size is now 15 (from 10)
 
 
 ### Imported "Grand Campaign" or another mod
