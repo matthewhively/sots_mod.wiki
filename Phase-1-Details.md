@@ -1,5 +1,5 @@
 # List of Changes
-(as of 74b3efad1516f446001312b480a00e3c05ed2518 `Move Tech Fields around`)
+(as of 24e022f9d897736772fe7f4b1375610dd9257b7f `Increased Trade Sector Size`)
 <br>Bugfixes listed with **[B]**
 
 ### Misc
