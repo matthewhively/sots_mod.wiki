@@ -1,5 +1,5 @@
 # List of Changes
-(as of 24e022f9d897736772fe7f4b1375610dd9257b7f `Increased Trade Sector Size`)
+(as of 8d80d9cb364c557c498206bb520293dc5779706a `Fixed expert systems description for ship construction cost`)
 <br>Bugfixes listed with **[B]**
 
 ### Misc
@@ -116,7 +116,12 @@
 
 
 ### Encounters
-- Tightened up spread in swarm (& queen) death credit bonus. The average value remains the same.
+- Swarm
+  - Tightened up spread in swarm (& queen) death credit bonus. The average value remains the same.
+  - Diverged swarm emitter weapon. Not the same definition as VN emitters.
+  - More swarm drones
+  - Swarm weapons cannot target planets (they don't care about planets, only asteroids)
+  - Buffed swarm queen head HP
 - Slightly later random encounter min-turn (35 from 25)
 - Adjusted how early/quickly endgame menaces will appear
 - Nerfed `The Herald` severely 
