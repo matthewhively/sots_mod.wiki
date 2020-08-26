@@ -1,5 +1,7 @@
 When a player is configured to start with additional technologies from the start of the game they are granted in this order with the following additional rules.
 
+TODO: humans get Node Focusing sometimes... figure out where it fits into this priority list.
+
 |# of + tech|Tech Name|Rules|
 |---|---|---|
 | 1  | Gene Modification  |   |
